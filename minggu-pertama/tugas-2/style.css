@@ -1,0 +1,27 @@
+body {
+    background-image: url(/minggu-pertama/tugas-2/1600w-EQcU9lTQ_-Q.webp);
+    background-size: cover;
+}  
+
+
+#homepage {
+    color: white;
+    text-align: center;
+    font-family: "Caveat", cursive;
+    color: white;
+}
+
+p {
+    color: black;
+    font-family:  "Caveat", cursive;
+}
+
+h2 {
+    color: black;
+    font-family:  "Caveat", cursive;
+}
+
+ol {
+    color: black;
+    font-family:  "Caveat", cursive;
+}

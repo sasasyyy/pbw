@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praktikum 2 - HTML CSS Lanjutan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- class no1 buat container jawaban soal no 1 biar lebih gampang styling -->
+    <!-- wrapper untuk soal nomor 1: container full-screen -->
+    <main class="no1">
+        <!-- konten utama (jawaban no 1) -->
+            <!-- area form pendaftaran -->
+      <div class="formarea">
+        <h1 class="title">Pendaftaran Mahasiswa Baru</h1>
+        <form action="" method="get">
+          <!-- input NPM -->
+          <div class="inputarea">
+            <label class="input-label" for="npm"
+              >NPM (Nomor Pokok Mahasiswa)</label
+            >
+            <input type="text" name="npm" id="npm" />
+          </div>
+          <!-- input nama -->
+          <div class="inputarea">
+            <label class="input-label" for="nama">Nama Lengkap</label>
+            <input type="text" name="nama" id="nama" />
+          </div>
+          <!-- textarea alamat -->
+          <div class="inputarea">
+            <label class="input-label" for="alamat">Alamat</label>
+            <textarea name="alamat" id="alamat" rows="5"></textarea>
+          </div>
+          <!-- radio jenis kelamin -->
+          <div class="inputarea">
+            <label class="input-label" for="jk">Jenis Kelamin</label>
+            <div class="pria">
+              <input type="radio" name="jk" id="pria" value="pria" />
+              <label class="radio-choice" for="pria">Pria</label>
+            </div>
+            <div class="wanita">
+              <input type="radio" name="jk" id="wanita" value="wanita" />
+              <label class="radio-choice" for="wanita">Wanita</label>
+            </div>
+          </div>
+          <!-- select program studi -->
+          <div class="inputarea">
+            <label class="input-label" for="prodi">Program Studi</label>
+            <select name="jurusan" id="jurusan">
+              <option value="Informatika">Informatika</option>
+              <option value="Sistem Informasi">Sistem Informasi</option>
+            </select>
+          </div>
+          <button type="submit" id="tambah">Tambah</button>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>

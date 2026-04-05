@@ -1,0 +1,47 @@
+body {
+    background-color: pink;
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background-color: white;
+    width: 70%;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.foto {
+    width: 250px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: hotpink;
+}
+
+p {
+    font-size: 14px;
+}
+
+ol {
+    text-align: left;
+    display: inline-block;
+}
+
+.btn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: hotpink;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: deeppink
+}
+

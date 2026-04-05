@@ -1,0 +1,104 @@
+/* ===== BODY ===== */
+/* aturan dasar untuk seluruh halaman: hilangkan margin,
+   beri font keluarga dan latar putih */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #ffffff;
+}
+
+/* kotak tengah yang membatasi lebar konten */
+.container {
+  width: 40%;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ===== CATEGORY ===== */
+/* teks kategori di tengah, warna abu-abu kecil */
+.category {
+  text-align: center;
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 15px;
+}
+
+/* ===== JUDUL UTAMA ===== */
+/* gaya untuk elemen <h1> utama halaman */
+h1 {
+  text-align: center;
+  font-size: 34px;
+  color: #1b2a6b;
+  margin-bottom: 10px;
+}
+
+/* ===== AUTHOR ===== */
+/* informasi penulis di bawah judul */
+.author {
+  text-align: center;
+  font-size: 13px;
+  color: gray;
+  margin-bottom: 50px;
+}
+
+/* ===== DAFTAR ISI ===== */
+/* judul daftar isi */
+.toc h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+/* daftar bernomor dalam daftar isi */
+.toc ol {
+  padding-left: 20px;
+  color: #2f55d4;
+}
+.toc li {
+  margin-bottom: 6px;
+}
+.toc a {
+  color: #2f55d4;
+  text-decoration: none;
+}
+
+/* ===== SUB JUDUL ===== */
+/* gaya untuk <h2> di setiap section */
+h2 {
+  font-size: 22px;
+  margin-top: 40px;
+  margin-bottom: 15px;
+}
+
+/* ===== PARAGRAF ===== */
+/* paragraf rata-justify dengan tinggi baris longgar */
+p {
+  text-align: justify;
+  line-height: 1.8;
+  font-size: 15px;
+  color: #444;
+}
+
+/* ===== HURUF PERTAMA BESAR ===== */
+/* efek drop cap pada paragraf pembuka */
+.intro::first-letter {
+  font-size: 42px;
+  font-weight: bold;
+  color: #1b2a6b;
+  float: left;
+  margin-right: 8px;
+  line-height: 1;
+}
+
+/* ===== SITASI ===== */
+/* teks kutipan kecil berwarna abu */
+.sitasi {
+  font-size: 12px;
+  color: #888;
+}
+
+/* ===== bold ===== */
+/* kelas untuk huruf tebal besar */
+.bold {
+  font-weight: bold;
+  font-size: 32px;
+}

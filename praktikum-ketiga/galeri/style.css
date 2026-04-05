@@ -1,0 +1,54 @@
+/* Reset semua margin, padding, dan box-sizing untuk konsistensi di seluruh halaman */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Styling untuk navbar, memberikan background abu-abu terang dan padding */
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 8px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  justify-content: space-between;
+}
+
+/* Membuat brand navbar lebih besar dan tebal */
+.navbar-brand {
+  font-size: 30px;
+  font-weight: 700;
+  color: #1f2937;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Styling link navigasi dengan warna gelap dan efek hover biru */
+.nav-link {
+  color: #333;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #007bff;
+}
+
+/* Padding dan alignment tengah untuk konten utama */
+.content {
+  padding: 20px;
+  text-align: center;
+}
+
+.content h1 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.content p {
+  font-size: 18px;
+  color: #555;
+}
